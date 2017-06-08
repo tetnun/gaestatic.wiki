@@ -23,3 +23,7 @@ Welcome to the gaestatic wiki!
 * GCS (Google Cloud Storage) 対応。
 * ファイルサイズ storage client での制限で 32MBでしたが、 Blobstore に対応し解決されました。 
 → 超巨大なのとかは、多分問題があると思うが、今の所事足りています。
+
+### 補足
+
+私の都合で仕様変更などする可能性があるので注意してね。
